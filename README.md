@@ -24,6 +24,11 @@
   </p>
 </div>
 
+
+# CANCELED
+This port with fixes has been cancelled because I have joined the dev team. 👍
+
+# Welcome!
 The first complete matching decompilation of a retail Dreamcast game, including all of the Katana SDK code it links: *Sonic Adventure* for the Dreamcast, supporting the Japanese (HDR-0001 v1.007), US (MK-51000 v1.005) and European (MK-51000-50 v1.003) releases from one shared codebase ([Regions](#regions)).
 
 <!-- progress -->
@@ -232,3 +237,4 @@ Special thanks to some amazing engineers:
 The Makefile, `dc.mk`, `config/*/compilers.mk`, `config/gcc.mk`, `config/dreamcast.mk` and the files committed to `.github/`, `engine/`, `tools/` and `tests/` are under the [MIT license](tools/LICENSE), except where a file carries its own notice. This MIT license doesn't cover the rest of the repository.
 
 This project isn't affiliated with or endorsed by SEGA.
+Assets are not included.
